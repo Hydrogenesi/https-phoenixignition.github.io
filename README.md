@@ -1,3 +1,6 @@
+<!-- cold-fold-pointer -->
+> **Part of the Cold Fold framework.** The current home of the Cold Fold framework and its engine is **[Phoenix-2.0-Apex-Edition](https://github.com/Hydrogenesi/Phoenix-2.0-Apex-Edition)**. This repository is kept as related work by James Paul Stanley Jr. ([ORCID 0000-0003-1898-6907](https://orcid.org/0000-0003-1898-6907)).
+
 # Phoenix Ignition
 
 **A public rite of hydrogen rebirth, mythic choreography, and ceremonial artifacts.**
@@ -125,3 +128,7 @@ git log
 ## 📜 License
 
 This project is part of the Phoenix Ignition ceremonial framework.
+
+---
+
+Copyright © 2025–2026 James Paul Stanley Jr.
